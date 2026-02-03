@@ -25,4 +25,22 @@ console.log("The datatype of", undef, "is", typeof undef);
 //What does typeof null return? Why is this considered a bug? typeof null returns object. This is a bug because null is a primitive datatype and is supposed to absence or non-existance of any object
 
 
+//Question 3
+
+//array of 5 favorite food 
+let arrOfFood = ["Chicken", "Beef", "Spinich", "Watermelon", "Banana"];
+//add new food
+arrOfFood.push("Mushroom");
+//remove first food
+arrOfFood.shift();
+
+console.log("After pushing and shifting:", arrOfFood);
+
+//Searching for food
+console.log("Index of Spinich:", arrOfFood.indexOf("Spinich"));
+
+//all food to UPPERCASE
+const uppercaseFoodArray = arrOfFood.map(n => n.toUpperCase());
+console.log("Array of Food in Uppercase:", uppercaseFoodArray);
+
 
