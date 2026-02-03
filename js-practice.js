@@ -109,4 +109,18 @@ console.log("String:", str2, "\nReversed:", stringReverser(str2));
 
 
 
+//Question 6
+
+//3 differences:
+//Running JavaScript in Browser: window and document objects, limitations to file system access, and security sandbox.
+//Running Javascript in Node.js: global and process objects, full file system access, and ability to run servers.
+
+//What is the window object:
+//is object that represents a window containing a DOM document which represents and interacts with HTML or XML based markup language. The Window Object is not available in Node.js
+
+//What is global object in Node.js:
+//it is an object with a global scope, being contained and visible in all other scopes, like local scopes. var statements exists on on global objects, whereas let and const do not.
+ 
+
+
 
