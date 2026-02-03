@@ -66,9 +66,47 @@ console.log("2nd course: ", student["courses"][1]);
 
 //Object Deconstructing name and age
 let {name, age} = student;
-console.log("Name", name, "and Age:", age);
+console.log("Name:", name, "and Age:", age);
 
 
 
-//
+//Question 5:
+
+const num1 = 10;
+const num2 = 30;
+const arrOfNum = [100, 10000, 20, 32, 475, 2938412, 6234];
+
+//basic function
+function sum(x, y) {
+    return x + y;
+}
+
+console.log(num1, "+", num2, "=", sum(num1, num2));
+
+//arrow function
+const sumArrowFunc = (x, y) => x + y;
+console.log(num1, "+", num2, "=", sumArrowFunc(num1, num2));
+
+//find largest number in array
+const largestInArray = function(array) {
+    let largestNum = array[0];
+    for (const num of array) {
+        if (num > largestNum) {
+            largestNum = num;
+        }
+    }
+    return largestNum;
+}
+console.log("Number Array:", arrOfNum);
+console.log("largest number in array:", largestInArray(arrOfNum));
+
+//reverse string
+let str2 = "abcdefghijklmnopqrstuvwxyz"
+const stringReverser = function(str) {
+    return str.split("").toReversed().join("");
+}
+console.log("String:", str2, "\nReversed:", stringReverser(str2));
+
+
+
 
