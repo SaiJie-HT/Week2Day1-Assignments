@@ -1,6 +1,7 @@
 //Name: Henry Tang
 
 //Question 1:
+console.log("=================================[1]=================================");
 
 const birthYear = 2004;
 let currentAge = 21;
@@ -9,8 +10,8 @@ console.log("In 2030, I will be", 2030-birthYear, "years old.");
 //Try to reassign the const - what happens? A TypeError occurs because one cannot update, change, or reassign to a constant variable.
 
 
-
 //Question 2:
+console.log("\n=================================[2]=================================");
 
 let str = "str";
 let xValue = 77;
@@ -27,8 +28,8 @@ console.log("The datatype of", undef, "is", typeof undef);
 //What does typeof null return? Why is this considered a bug? typeof null returns object. This is a bug because null is a primitive datatype and is supposed to absence or non-existance of any object
 
 
-
 //Question 3
+console.log("\n=================================[3]=================================");
 
 //array of 5 favorite food 
 let arrOfFood = ["Chicken", "Beef", "Spinich", "Watermelon", "Banana"];
@@ -47,16 +48,14 @@ const uppercaseFoodArray = arrOfFood.map(n => n.toUpperCase());
 console.log("Array of Food in Uppercase:", uppercaseFoodArray);
 
 
-
 //Question 4:
+console.log("\n=================================[4]=================================");
 
 const student = {
     name: "Jane Doe",
     age: 23,
     courses: ["CISC1010", "ANTH1105", "MATH1012"],
     isEnrolled: true,
-
-
 }
 
 //add GPA property
@@ -69,8 +68,8 @@ let {name, age} = student;
 console.log("Name:", name, "and Age:", age);
 
 
-
 //Question 5:
+console.log("\n=================================[5]=================================");
 
 const num1 = 10;
 const num2 = 30;
@@ -80,7 +79,6 @@ const arrOfNum = [100, 10000, 20, 32, 475, 2938412, 6234];
 function sum(x, y) {
     return x + y;
 }
-
 console.log(num1, "+", num2, "=", sum(num1, num2));
 
 //arrow function
@@ -108,9 +106,9 @@ const stringReverser = function(str) {
 console.log("String:", str2, "\nReversed:", stringReverser(str2));
 
 
-
 //Question 6
-
+console.log("\n=================================[6]=================================");
+console.log("check comments under 'Question 6' in js-practice.js file");
 //3 differences:
 //Running JavaScript in Browser: window and document objects, limitations to file system access, and security sandbox.
 //Running Javascript in Node.js: global and process objects, full file system access, and ability to run servers.
@@ -120,7 +118,7 @@ console.log("String:", str2, "\nReversed:", stringReverser(str2));
 
 //What is global object in Node.js:
 //it is an object with a global scope, being contained and visible in all other scopes, like local scopes. var statements exists on on global objects, whereas let and const do not.
- 
+
 
 
 
