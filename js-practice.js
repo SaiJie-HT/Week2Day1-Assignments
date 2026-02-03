@@ -8,6 +8,8 @@ console.log("In 2030, I will be", 2030-birthYear, "years old.");
 //birthYear = 2010;
 //Try to reassign the const - what happens? A TypeError occurs because one cannot update, change, or reassign to a constant variable.
 
+
+
 //Question 2:
 
 let str = "str";
@@ -23,6 +25,7 @@ console.log("The datatype of", nullVar, "is", typeof nullVar );
 console.log("The datatype of", undef, "is", typeof undef);
 
 //What does typeof null return? Why is this considered a bug? typeof null returns object. This is a bug because null is a primitive datatype and is supposed to absence or non-existance of any object
+
 
 
 //Question 3
@@ -43,4 +46,29 @@ console.log("Index of Spinich:", arrOfFood.indexOf("Spinich"));
 const uppercaseFoodArray = arrOfFood.map(n => n.toUpperCase());
 console.log("Array of Food in Uppercase:", uppercaseFoodArray);
 
+
+
+//Question 4:
+
+const student = {
+    name: "Jane Doe",
+    age: 23,
+    courses: ["CISC1010", "ANTH1105", "MATH1012"],
+    isEnrolled: true,
+
+
+}
+
+//add GPA property
+student.gpa = 3.7;
+//Access 2nd course in courses array
+console.log("2nd course: ", student["courses"][1]);
+
+//Object Deconstructing name and age
+let {name, age} = student;
+console.log("Name", name, "and Age:", age);
+
+
+
+//
 
